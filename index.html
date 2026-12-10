@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jogo da Memória — Edição Vice City</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topo">
+    <div class="titulo-area">
+      <span class="badge">JOGO DA MEMÓRIA</span>
+      <h1>EDIÇÃO <span>VICE CITY</span></h1>
+    </div>
+
+    <div class="status">
+      <div class="stat-box">
+        <span>Tempo</span>
+        <strong id="tempo">00:00</strong>
+      </div>
+      <div class="stat-box">
+        <span>Movimentos</span>
+        <strong id="movimentos">0</strong>
+      </div>
+      <div class="stat-box">
+        <span>Pares</span>
+        <strong id="pares-texto">0 / 6</strong>
+      </div>
+      <button id="btn-reiniciar" type="button">Embaralhar</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="tabuleiro" class="tabuleiro" aria-label="Tabuleiro Vice Memory VI"></section>
+  </main>
+
+  <div id="modal-vitoria" class="modal oculto">
+    <div class="modal-conteudo">
+      <span class="badge">MISSÃO CONCLUÍDA</span>
+      <h2>RESPEITO MÁXIMO!</h2>
+      <p id="resumo-vitoria"></p>
+      <button id="btn-jogar-novamente" type="button">Jogar Novamente</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
